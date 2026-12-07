@@ -47,6 +47,14 @@ PROFILES = {
         "bridgeSha256": "7f7c70e203a80f1f3bc2cdb725e80a4f01b3e98f2a87b56a124611fc56832be3",
         "deflatedAst": True,
     },
+    "macos-arm64-bitwig-6.1.10": {
+        "version": "6.1.10",
+        "platform": "macos-arm64",
+        "jarSha256": "813083ba09c3fa86f7d75062987413bac824d7a8544fc2ccebba6d53b534298e",
+        "libsSha256": "f00d33c0b8d74025b02e5268ad61c055c8dbda96b4bb43fd40b605b853576c68",
+        "bridgeSha256": "7f7c70e203a80f1f3bc2cdb725e80a4f01b3e98f2a87b56a124611fc56832be3",
+        "deflatedAst": True,
+    },
     "linux-x86_64-bitwig-6.1.7": {
         "version": "6.1.7",
         "platform": "linux-x86_64",

@@ -48,8 +48,10 @@ Turn on the mixer's Devices section (the toggles at the bottom of the mixer) to 
 
 ## Build
 
-Built against Bitwig Studio 6.1.7 on macOS (Apple silicon). Build and load it the
-same way as the blueprint device: see [BUILD.md](../../docs/BUILD.md) and
+Built for Bitwig Studio 6.1.10, 6.1.7 and 6.1.4 on macOS (Apple silicon): use the
+build for your Bitwig version. `bitwig-project.json` targets 6.1.7;
+`bitwig-project.macos-6.1.10.json` builds for 6.1.10 (`build.py --project-file`).
+Build and load it the same way as the blueprint device: see [BUILD.md](../../docs/BUILD.md) and
 [BITWIG-TEST.md](../../docs/BITWIG-TEST.md).
 
 Opening a project with VU Meter in a Bitwig that doesn't have it installed can crash
